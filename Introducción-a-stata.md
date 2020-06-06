@@ -20,5 +20,12 @@ Las bases de datos que guarda stata utilizan la extensión “. dta”.
 |float	|Real	|8 dígitos de precisión|
 |double|Real	|17 dígitos de precisión|
 
+## Interfaz de stata.
+Stata utiliza cinco ventanas que nos permiten obtener información y realizar operaciones. En la Figura 1, se muestran las ventanas de stata y la barra de herramientas. En la ventana de variables, stata mostrara la lista de variables que contiene la base de datos; en la ventana de propiedades, stata muestra una descripción detallada de las propiedades de las variables y una descripción general de las propiedades de la base de datos; en la ventana de comandos, se escriben los comandos que stata va a ejecutar; en la ventana de revisión, stata enumera y guarda los comandos utilizados anteriormente; por último en la ventana de resultados, stata muestra las salidas de los comandos que se han ejecutado.
+
+En la barra de herramientas se encuentran algunos accesos rápidos que nos permiten abrir archivos do-file, log y dta, también permite abrir una ventana para explorar o editar la base que se encuentra cargada.
+
+### Figura 1. Clic en la imagen para ver tutorial
+[![Video 1 - Interfaz de stata](https://github.com/juancpenaurbina/SDP/blob/master/Github/Interfaz.png)](https://youtu.be/BmBX1YgWPzc)
 ## Ejercicio
 [Ejercicio 1](https://github.com/juancpenaurbina/stata/wiki/Ejercicios)
