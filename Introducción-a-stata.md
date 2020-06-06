@@ -14,11 +14,11 @@ Las bases de datos que guarda stata utilizan la extensión “. dta”.
 |-------|--------------------------------|-|
 |str(n)	|Texto de máximo (n) carácter(es)|n|
 |**Numérico**|
-|byte:	|Entero	|entre -127 - 100|
-|int:	|Entero	|entre -32.767 - 32.740|
-|long:	|Entero	|entre -2,147,483,647 - 2,147,483,620|
-|float:	|Real	|8 dígitos de precisión|
-|double:|Real	|17 dígitos de precisión|
+|byte	|Entero	|entre -127 - 100|
+|int	|Entero	|entre -32.767 - 32.740|
+|long	|Entero	|entre -2,147,483,647 - 2,147,483,620|
+|float	|Real	|8 dígitos de precisión|
+|double|Real	|17 dígitos de precisión|
 
 ## Ejercicio 1:
 [Ejercicios](https://github.com/juancpenaurbina/stata/wiki/Ejercicios)
