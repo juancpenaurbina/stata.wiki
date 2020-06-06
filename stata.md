@@ -9,4 +9,13 @@ Es un archivo de texto en el cual se pueden escribir las instrucciones y comando
 Los archivos tipo log muestran en texto todos los outputs que ejecuta stata.
 ## ¿Qué es un archivo dta?
 Las bases de datos que guarda stata utilizan la extensión “. dta”.
-## # ¿Cuáles son los tipos de variables que usa stata?
+## ¿Cuáles son los tipos de variables que usa stata?
+|**Texto**|||
+|-------|--------------------------------|-|
+|str(n)	|Texto de máximo (n) carácter(es)|n|
+|**Numérico**|
+|byte:	|Entero	|entre -127 - 100|
+|int:	|Entero	|entre -32.767 - 32.740|
+|long:	|Entero	|entre -2,147,483,647 - 2,147,483,620|
+|float:	|Real	|8 dígitos de precisión|
+|double:|Real	|17 dígitos de precisión|
