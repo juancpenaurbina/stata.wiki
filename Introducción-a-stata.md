@@ -20,8 +20,5 @@ Las bases de datos que guarda stata utilizan la extensión “. dta”.
 |float	|Real	|8 dígitos de precisión|
 |double|Real	|17 dígitos de precisión|
 
-## Ejercicio 1:
-[Ejercicios](https://github.com/juancpenaurbina/stata/wiki/Ejercicios)
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+## Ejercicio
+[Ejercicio 1](https://github.com/juancpenaurbina/stata/wiki/Ejercicios)
