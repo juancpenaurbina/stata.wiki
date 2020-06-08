@@ -54,5 +54,19 @@ ejecutando la anterior linea de código en stata, se crea una ventana emergente 
 |[tabulate](https://www.stata.com/manuals13/rtabulateoneway.pdf)|Muestra una tabla de frecuencias 	| `tab foreign`
 |[use](https://www.stata.com/manuals/duse.pdf)|Abre una base de datos con extensión .dta	| `use “C:\Users\juanc\Documents\Proyectos\auto.dta”`   en este caso se esta indicando que la base se encuentra en la carpeta **proyectos**.
  
+## 3. Combinando bases de datos
+ 
+Existen dos tipos de combinaciones en las bases de datos: por un lado, se tiene la unión de dos bases de datos, por ejemplo, cuando se tiene una base de datos con características de las personas y se desea unir las características del hogar al que pertenecen. La segunda combinación se utiliza para añadir observaciones de las mismas variables. Siguiendo el ejemplo anterior, este procedimiento se aplicaría cuando se tienen dos bases de personas de dos ciudades distintas con las mismas variables y se desea obtener de esas dos bases, una sola. En stata estas combinaciones se realizan mediante los comandos merge y append, respectivamente.
 
 [Video 3 - Combinando bases de datos en stata](https://youtu.be/2jT-0UxizgU)
+
+|Comando	|Sintaxis	|Descripción|
+|---------------|---------------|-----------|
+|[merge](https://www.stata.com/manuals13/dmerge.pdf)|`merge 1:1 variable llave using base de datos` 	|Se utiliza cuando la variable llave es un identificador único en la base master y en la base using|
+|[merge](https://www.stata.com/manuals13/dmerge.pdf)	|`merge m:1 variable llave using base de datos`	|Se utiliza cuando la variable llave es un identificador único en la base using, pero no en la master.|
+|[merge](https://www.stata.com/manuals13/dmerge.pdf)	|`merge 1:m variable llave using base de datos`	|Se utiliza cuando la variable llave es un identificador único en la base master, pero no en la base using.|
+|[merge](https://www.stata.com/manuals13/dmerge.pdf)	|`merge m:m variable llave using base de datos`	|Se utiliza cuando la llave no es un identificador único en ninguna de las dos bases.|
+|[append](https://www.stata.com/manuals13/dappend.pdf)|`append using base de datos`	|se utiliza cuando se quiere pegar observaciones de dos bases en las que coinciden las variables. 
+
+
+
