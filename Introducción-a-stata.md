@@ -37,6 +37,7 @@ Stata contiene una ayuda que explica como se deben usar los comandos y que opcio
 ejecutando la anterior linea de código en stata, se crea una ventana emergente en donde se encuentra la definición del comando, la sintaxis, la manera en que se puede ejecutar el comando desde la barra de herramientas, la descripción, ejemplos, entre otras.
 
 ### otros comandos básicos:
+[Video 2 - Comandos Basicos](https://youtu.be/-Ta1pZzTeWw)
 
 |Comando	|Descripción	|Ejemplo|
 |---------------|---------------|-------|
@@ -51,4 +52,4 @@ ejecutando la anterior linea de código en stata, se crea una ventana emergente 
 |[use](https://www.stata.com/manuals/duse.pdf)|Abre una base de datos con extensión .dta	| `use “C:\Users\juanc\Documents\Proyectos\auto.dta”`   en este caso se esta indicando que la base se encuentra en la carpeta **proyectos**.
  
 
-
+[Video 3 - Combinando bases de datos en stata](https://youtu.be/2jT-0UxizgU)
