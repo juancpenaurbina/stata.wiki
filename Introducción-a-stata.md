@@ -1,15 +1,15 @@
-##  Conceptos básicos:
-## ¿Qué es stata?
+##  1. Conceptos básicos:
+## * ¿Qué es stata?
 Es un software estadístico que permite gestionar datos, realizar análisis estadístico, trazar gráficos, y realizar simulaciones. 
-## ¿Cuáles son los tipos de archivos que utiliza stata?
+## *¿Cuáles son los tipos de archivos que utiliza stata?
 Stata utiliza archivos con extensión .do (do-file), .smcl (archivos tipo log) y .dta (bases de datos).
-## ¿Qué es un do-file?
+## *¿Qué es un do-file?
 Es un archivo de texto en el cual se pueden escribir las instrucciones y comandos que se ejecutaran en stata.
-## ¿Qué es un archivo Log?
+## *¿Qué es un archivo Log?
 Los archivos tipo log muestran en texto todos los outputs que ejecuta stata.
-## ¿Qué es un archivo dta?
+## *¿Qué es un archivo dta?
 Las bases de datos que guarda stata utilizan la extensión “. dta”.
-## ¿Cuáles son los tipos de variables que usa stata?
+## *¿Cuáles son los tipos de variables que usa stata?
 |**Texto**|||
 |-------|--------------------------------|-|
 |str(n)	|Texto de máximo (n) carácter(es)|n|
@@ -20,12 +20,20 @@ Las bases de datos que guarda stata utilizan la extensión “. dta”.
 |float	|Real	|8 dígitos de precisión|
 |double|Real	|17 dígitos de precisión|
 
-## Interfaz de stata.
+## 2. Interfaz de stata.
 Stata utiliza cinco ventanas que nos permiten obtener información y realizar operaciones. En la Figura 1, se muestran las ventanas de stata y la barra de herramientas. En la ventana de variables, stata mostrara la lista de variables que contiene la base de datos; en la ventana de propiedades, stata muestra una descripción detallada de las propiedades de las variables y una descripción general de las propiedades de la base de datos; en la ventana de comandos, se escriben los comandos que stata va a ejecutar; en la ventana de revisión, stata enumera y guarda los comandos utilizados anteriormente; por último en la ventana de resultados, stata muestra las salidas de los comandos que se han ejecutado.
 
 En la barra de herramientas se encuentran algunos accesos rápidos que nos permiten abrir archivos do-file, log y dta, también permite abrir una ventana para explorar o editar la base que se encuentra cargada.
 
 ### Figura 1. Clic en la imagen para ver tutorial
 [![Video 1 - Interfaz de stata](https://github.com/juancpenaurbina/SDP/blob/master/Github/Interfaz.png)](https://youtu.be/BmBX1YgWPzc)
-## Ejercicio
-[Ejercicio 1](https://github.com/juancpenaurbina/stata/wiki/Ejercicios)
+
+## 3. Comandos Básicos
+
+Stata contiene una ayuda que explica como se deben usar los comandos y que opciones soportan. Esta ayuda se obtiene mediante el comando `help`. Escribiendo `help` y el comando del que se desea tener información:
+
+> [help display](https://www.stata.com/manuals13/pdisplay.pdf)
+
+Escribiendo la anterior linea de código a stata, se crea una ventana emergente en donde se encuentra la definición del comando, la sintaxis, la manera en que se puede ejecutar el comando desde la barra de herramientas, la descripción, ejemplos, entre otras.
+
+
