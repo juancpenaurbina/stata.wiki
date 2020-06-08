@@ -25,8 +25,11 @@ Stata utiliza cinco ventanas que nos permiten obtener información y realizar op
 
 En la barra de herramientas se encuentran algunos accesos rápidos que nos permiten abrir archivos do-file, log y dta, también permite abrir una ventana para explorar o editar la base que se encuentra cargada.
 
-### Figura 1. Clic en la imagen para ver tutorial
-[![Video 1 - Interfaz de stata](https://github.com/juancpenaurbina/SDP/blob/master/Github/Interfaz.png)](https://youtu.be/BmBX1YgWPzc)
+
+### Figura 1. Interfaz de stata.
+![Video 1 - Interfaz de stata](https://github.com/juancpenaurbina/SDP/blob/master/Github/Interfaz.png)
+
+[Video 1 - Interfaz de stata](https://youtu.be/BmBX1YgWPzc)
 
 ## 3. Comandos Básicos
 
