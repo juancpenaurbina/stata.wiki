@@ -39,8 +39,9 @@ Stata contiene una ayuda que explica como se deben usar los comandos y que opcio
 
 ejecutando la anterior linea de código en stata, se crea una ventana emergente en donde se encuentra la definición del comando, la sintaxis, la manera en que se puede ejecutar el comando desde la barra de herramientas, la descripción, ejemplos, entre otras.
 
-### otros comandos básicos:
 [Video 2 - Comandos Basicos](https://youtu.be/-Ta1pZzTeWw)
+
+En la siguiente tabla se muestran otros comandos basicos
 
 |Comando	|Descripción	|Ejemplo|
 |---------------|---------------|-------|
