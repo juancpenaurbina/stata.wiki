@@ -34,6 +34,21 @@ Stata contiene una ayuda que explica como se deben usar los comandos y que opcio
 
 > [help display](https://www.stata.com/manuals13/pdisplay.pdf)
 
-Escribiendo la anterior linea de código a stata, se crea una ventana emergente en donde se encuentra la definición del comando, la sintaxis, la manera en que se puede ejecutar el comando desde la barra de herramientas, la descripción, ejemplos, entre otras.
+ejecutando la anterior linea de código en stata, se crea una ventana emergente en donde se encuentra la definición del comando, la sintaxis, la manera en que se puede ejecutar el comando desde la barra de herramientas, la descripción, ejemplos, entre otras.
+
+### otros comandos básicos:
+
+|Comando	|Descripción	|Ejemplo|
+|---------------|---------------|-------|
+|[help](https://www.stata.com/manuals13/rhelp.pdf)	|Abre una ventana emergente con la ayuda de un comando.	| `help summarize`
+|[display](https://www.stata.com/manuals13/pdisplay.pdf)	|Muestra cadenas de texto o expresiones de escalares.	|`display “Hola mundo”`
+|[pwd](https://www.stata.com/manuals/dcd.pdf)	|Muestra la ruta del directorio actual.	| `pwd`
+|[cd](https://www.stata.com/manuals/dcd.pdf)	|Se utiliza para cambiar el directorio.	| `cd “C:\Users\juanc\Documents\Proyectos”`
+|[browse](https://www.stata.com/manuals13/dedit.pdf)|Abre la base de datos en modo lectura.	| `browse`
+|[edit](https://www.stata.com/manuals13/dedit.pdf)|Abre la base de datos en modo edición.	| `edit`
+|[summarize](https://www.stata.com/manuals13/rsummarize.pdf)|Muestra estadísticas descriptivas de una o varias variables	| `summarize price mpg`
+|[tabulate](https://www.stata.com/manuals13/rtabulateoneway.pdf)|Muestra una tabla de frecuencias 	| `tab foreign`
+|[use](https://www.stata.com/manuals/duse.pdf)|Abre una base de datos con extensión .dta	| `use “C:\Users\juanc\Documents\Proyectos\auto.dta”`   en este caso se esta indicando que la base se encuentra en la carpeta **proyectos**.
+ 
 
 
