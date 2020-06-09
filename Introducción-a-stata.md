@@ -54,6 +54,10 @@ En la siguiente tabla se muestran otros comandos basicos
 |[summarize](https://www.stata.com/manuals13/rsummarize.pdf)|Muestra estadísticas descriptivas de una o varias variables	| `summarize price mpg`
 |[tabulate](https://www.stata.com/manuals13/rtabulateoneway.pdf)|Muestra una tabla de frecuencias 	| `tab foreign`
 |[use](https://www.stata.com/manuals/duse.pdf)|Abre una base de datos con extensión .dta	| `use “C:\Users\juanc\Documents\Proyectos\auto.dta”`   en este caso se esta indicando que la base se encuentra en la carpeta **proyectos**.
+|[keep](https://www.stata.com/manuals13/ddrop.pdf) |Es utilizado para mantener variables u observaciones de interés, eliminando el resto de variables. | `keep mpg weight foreign`
+|[generate](https://www.stata.com/manuals13/dgenerate.pdf)|Se utiliza para crear una variable |`generate weight2 = weight^2`
+|[replace](https://www.stata.com/manuals13/dgenerate.pdf)| Se utiliza para remplazar contenidos de las variables existentes | `replace rep78 = 0 if rep78 == .`
+|[collapse](https://www.stata.com/manuals13/dcollapse.pdf)|crea una base de datos con estadísticas descriptivas a partir de la base de datos cargada actualmente| `collapse (mean) length (sum) weight, by(foreign)` En este caso, genera una base con la media de **length** y la suma de **weight** para los dos grupos de la variable foreign (Domestic, Foreign).
  
 ## 3. Combinando bases de datos
  
