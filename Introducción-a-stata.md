@@ -97,5 +97,18 @@ Mediante un gráfico de dispersión podríamos observar esta relación.
 
 ![scatter mpg weight](https://github.com/juancpenaurbina/SDP/blob/master/Github/scatter%20mpg%20weight.png)
 
+## Regresión lineal
 
+Al tener conocimiento de la relación lineal tan fuerte que presentan las variables mpg y weight (-0.81) y viendo la gráfica anterior, quisiéramos comprobar si existe causalidad. Para esto usamos la regresión lineal para predecir los valores de mpg mediante la variable weight. 
+
+> [help regress](https://www.stata.com/manuals13/rregress.pdf)
+
+`regress mpg weight`
+
+
+
+|mpg |Coef. | Std. Err.|t| P>t |[95% Conf. Interval]|
+|-------------|-------------|-------------|------|----------|---------------------- |
+|      weight |  -.0060087  |   .0005179  |-11.60|  0.000   | -.0070411   -.0049763 |
+|       _cons |   39.44028  |  1.614003   | 24.44| 0.000    |  36.22283    42.65774 |
 
