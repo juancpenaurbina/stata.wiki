@@ -111,7 +111,7 @@ Al tener conocimiento de la relación lineal tan fuerte que presentan las variab
 |      weight |  -.0060087  |   .0005179  |-11.60|  0.000   | -.0070411   -.0049763 |
 |       _cons |   39.44028  |  1.614003   | 24.44| 0.000    |  36.22283    42.65774 |
 
-para predecir los valores de mpg explicado por la regresión usamos el comando `predict`
+para predecir los valores de mpg explicado por la weight usamos el comando `predict`
 
 > predict mpg_hat, xb
 
@@ -120,5 +120,4 @@ Para comparar graficamos mpg_hat y mpg contra weight y adicionalmente dibujamos 
 > twoway (scatter mpg_hat weight, sort) (scatter mpg weight) (lfit mpg weight)
 
 ![mpg mpg_hat lfit](https://github.com/juancpenaurbina/SDP/blob/master/Github/grafica%20mpg%20mpg_hat.png)
-
 
