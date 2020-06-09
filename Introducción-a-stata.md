@@ -73,7 +73,8 @@ Existen dos tipos de combinaciones en las bases de datos: por un lado, se tiene 
 |[merge](https://www.stata.com/manuals13/dmerge.pdf)	|`merge m:m variable llave using base de datos`	|Se utiliza cuando la llave no es un identificador único en ninguna de las dos bases.|
 |[append](https://www.stata.com/manuals13/dappend.pdf)|`append using base de datos`	|se utiliza cuando se quiere pegar observaciones de dos bases en las que coinciden las variables. 
 
-## Correlación y regresión lineal en stata.
+## Correlación
+
 Para conocer si dos variables tienen una relación lineal utilizamos el comando `correlate` el cual muestra una matriz de correlaciones para un grupo de variables, en el siguiente ejemplo se muestra la correlación lineal entre las variables **mpg**, **weight**, **price** de la base de datos auto.
 
 `sysuse auto`
@@ -86,6 +87,8 @@ Para conocer si dos variables tienen una relación lineal utilizamos el comando 
 |weight	|-0.8072|	1.0000 |
 |price	|-0.4686|	0.5386 |	1.0000|
 
+[correlate-stata](https://www.stata.com/manuals13/rcorrelate.pdf)
+
 El coeficiente de correlación oscila entre -1 y 1. El signo negativo indica una relación lineal inversa, por ejemplo la relación entre la variable mpg y weight, entre más pesado sea un vehículo (weight), menor es la distancia que alcanza a recorrer por galón (mpg). por otro lado, un signo positivo representa una relación lineal positiva, esto es, cuando aumenta la variable weight, la variable price también aumenta.  
 
 Mediante un gráfico de dispersión podríamos observar esta relación.
@@ -93,3 +96,6 @@ Mediante un gráfico de dispersión podríamos observar esta relación.
 `twoway (scatter mpg weight)`
 
 ![scatter mpg weight](https://github.com/juancpenaurbina/SDP/blob/master/Github/scatter%20mpg%20weight.png)
+
+
+
